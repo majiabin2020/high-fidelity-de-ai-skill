@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Voice Rewriter"
+  short_description: "Rewrite text from a supplied style corpus; no corpus, no high-fidelity rewrite."
+  default_prompt: "Rewrite this text using my privacy-sanitized style samples. If I have not provided enough samples, ask for corpus first instead of rewriting. For third-party style references, require my responsibility acknowledgement. Do not do generic de-AI rewriting or return uncertified drafts as final."

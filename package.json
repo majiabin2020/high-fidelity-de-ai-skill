@@ -1,0 +1,29 @@
+{
+  "name": "high-fidelity-de-ai-skill",
+  "version": "0.1.0",
+  "description": "高保真去除 AI 味 Skill：基于语料库、Harness 和 Loop Engineering 的文风回写系统。",
+  "license": "MIT",
+  "author": "majiabin2020",
+  "bin": {
+    "high-fidelity-de-ai-skill": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/majiabin2020/high-fidelity-de-ai-skill.git"
+  },
+  "keywords": [
+    "codex-skill",
+    "agent-skill",
+    "de-ai",
+    "writing",
+    "voice",
+    "harness",
+    "loop-engineering"
+  ]
+}
